@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --mm-blue: #0a7cff;
+  --mm-blue-dark: #0b3ea8;
+  --mm-sky: #eaf5ff;
+  --mm-sky-2: #f7fbff;
+  --mm-orange: #ff6a00;
+  --mm-orange-dark: #f04f00;
+  --mm-yellow: #ffd84d;
+  --mm-ink: #11213a;
+  --mm-muted: #5f6f89;
+  --mm-white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(to bottom, #eaf5ff, #f3f7fb 45%, #f8fafc);
+  color: var(--mm-ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #ffd84d;
+  color: #11213a;
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.06);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 16s linear infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3.2s ease-in-out infinite;
+}
